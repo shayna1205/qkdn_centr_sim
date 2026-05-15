@@ -14,6 +14,8 @@ simple QKDNC
         volatile double fixedInterArrivalMin @unit(s) = default(30s);
         volatile double fixedInterArrivalMax @unit(s) = default(180s);
         int fixedKeyBytes = default(10000);
+        int workingTraceTaskCount = default(600);
+        string workingTraceFile = default("");
         string randomInterArrivalOptions = default("10 30 60");
         int randomMinKeyBytes = default(1024);
         int randomMaxKeyBytes = default(10240);

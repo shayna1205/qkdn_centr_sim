@@ -47,12 +47,22 @@ struct EdgeQueueEntry {
     omnetpp::simtime_t finishTime;
 };
 
+struct WorkingTraceEntry {
+    int traceIndex = -1;
+    int userId = -1;
+    int srcId = -1;
+    int dstId = -1;
+    int keyBytes = 0;
+    omnetpp::simtime_t arrivalTime;
+};
+
 class QKDNC : public omnetpp::cSimpleModule
 {
   private:
     enum SelfKind {
         FIXED_PAIR_EVENT_BASE = 1000,
         RANDOM_PAIR_EVENT = 9000,
+        WORKING_TRACE_EVENT = 9500,
         EDGE_START_EVENT_BASE = 10000
     };
 
@@ -72,6 +82,7 @@ class QKDNC : public omnetpp::cSimpleModule
     std::unordered_map<int, int> activeSubtasksBySenderNodeId;
     std::vector<std::pair<int, int>> fixedPairs;
     std::vector<double> randomInterArrivalOptions;
+    std::vector<WorkingTraceEntry> workingTrace;
     std::unordered_map<int, TaskState> activeTasks;
 
     std::string requestMode;
@@ -83,12 +94,16 @@ class QKDNC : public omnetpp::cSimpleModule
     long completedTasks = 0;
     long droppedTasks = 0;
     long roundRobinCounter = 0;
+    int nextWorkingTraceIndex = 0;
     double totalDelay = 0.0;
     double maxDelay = 0.0;
     double totalTaskWorkingDuration = 0.0;
     double maxTaskWorkingDuration = 0.0;
     double totalCacheWait = 0.0;
     double maxCacheWait = 0.0;
+    std::vector<double> edgeTotalCacheWait;
+    std::vector<double> edgeMaxCacheWait;
+    std::vector<long> edgeCacheWaitSamples;
     long currentControllerCacheBytesTotal = 0;
     long maxControllerCacheBytesTotal = 0;
     long maxControllerCacheBytesOnSingleEdge = 0;
@@ -122,6 +137,12 @@ class QKDNC : public omnetpp::cSimpleModule
     void scheduleFixedRequestAt(int pairIndex, omnetpp::simtime_t arrivalTime);
     void scheduleNextFixedRequest(int pairIndex);
     void scheduleNextRandomRequest();
+    std::string workingTracePath() const;
+    bool loadWorkingTrace();
+    void generateWorkingTrace();
+    void saveWorkingTrace() const;
+    void scheduleNextWorkingTraceEntry();
+    void finishWorkingTraceRunIfDone();
     void processRequest(int userId, int srcId, int dstId, int keyBytes);
     void handleCompletion(class LinkCompletion *completion);
     std::vector<std::vector<int>> findAllShortestPaths(int srcId, int dstId) const;

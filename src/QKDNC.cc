@@ -5,8 +5,10 @@
 #include <algorithm>
 #include <cmath>
 #include <cctype>
+#include <filesystem>
 #include <fstream>
 #include <functional>
+#include <iomanip>
 #include <limits>
 #include <queue>
 #include <sstream>
@@ -193,6 +195,9 @@ void QKDNC::initialize()
     controllerCacheBytes.assign(edges.size(), 0);
     maxControllerCacheBytesByEdge.assign(edges.size(), 0);
     edgeUseCount.assign(edges.size(), 0);
+    edgeTotalCacheWait.assign(edges.size(), 0.0);
+    edgeMaxCacheWait.assign(edges.size(), 0.0);
+    edgeCacheWaitSamples.assign(edges.size(), 0);
 
     scheduleInitialRequests();
 }
@@ -221,6 +226,15 @@ void QKDNC::handleMessage(cMessage *msg)
             int keyBytes = intuniform(par("randomMinKeyBytes").intValue(), par("randomMaxKeyBytes").intValue());
             processRequest(0, srcId, dstId, keyBytes);
             scheduleNextRandomRequest();
+        }
+        else if (msg->getKind() == WORKING_TRACE_EVENT) {
+            if (nextWorkingTraceIndex < (int)workingTrace.size()) {
+                const WorkingTraceEntry& entry = workingTrace[nextWorkingTraceIndex];
+                processRequest(entry.userId, entry.srcId, entry.dstId, entry.keyBytes);
+                nextWorkingTraceIndex++;
+                scheduleNextWorkingTraceEntry();
+                finishWorkingTraceRunIfDone();
+            }
         }
         else if (msg->getKind() >= EDGE_START_EVENT_BASE && msg->getKind() < EDGE_START_EVENT_BASE + (int)edges.size()) {
             handleEdgeStart(msg->getKind() - EDGE_START_EVENT_BASE);
@@ -251,6 +265,9 @@ void QKDNC::finish()
         recordScalar((prefix + "useCount").c_str(), edgeUseCount[i]);
         recordScalar((prefix + "estimatedQueueDepthAtEnd").c_str(), estimatedQueueDepth[i]);
         recordScalar((prefix + "maxCacheBytes").c_str(), maxControllerCacheBytesByEdge[i]);
+        recordScalar((prefix + "avgCacheWait").c_str(),
+                edgeCacheWaitSamples[i] == 0 ? 0 : edgeTotalCacheWait[i] / edgeCacheWaitSamples[i]);
+        recordScalar((prefix + "maxCacheWait").c_str(), edgeMaxCacheWait[i]);
     }
 }
 
@@ -575,7 +592,11 @@ void QKDNC::parseRandomIntervals()
 void QKDNC::scheduleInitialRequests()
 {
     if (requestMode == "randomPairs") {
-        scheduleNextRandomRequest();
+        if (!loadWorkingTrace()) {
+            generateWorkingTrace();
+            saveWorkingTrace();
+        }
+        scheduleNextWorkingTraceEntry();
         return;
     }
 
@@ -613,6 +634,178 @@ void QKDNC::scheduleNextRandomRequest()
     auto *msg = new cMessage("randomUserRequest");
     msg->setKind(RANDOM_PAIR_EVENT);
     scheduleAt(nextArrival, msg);
+}
+
+std::string QKDNC::workingTracePath() const
+{
+    std::string path = par("workingTraceFile").stdstringValue();
+    return path.empty() ? "results/workingTrace.csv" : path;
+}
+
+bool QKDNC::loadWorkingTrace()
+{
+    std::string path = workingTracePath();
+    if (!std::filesystem::exists(path))
+        return false;
+
+    std::ifstream in(path);
+    if (!in.is_open())
+        throw cRuntimeError("Cannot read workingTrace file '%s'", path.c_str());
+
+    workingTrace.clear();
+    nextWorkingTraceIndex = 0;
+
+    std::string line;
+    int lineNo = 0;
+    while (std::getline(in, line)) {
+        lineNo++;
+        line = trim(line);
+        if (line.empty())
+            continue;
+        if (lineNo == 1 && line.find("traceIndex") != std::string::npos)
+            continue;
+
+        std::vector<std::string> fields = split(line, ',');
+        if (fields.size() < 6)
+            throw cRuntimeError("Invalid workingTrace line %d in '%s': expected 6 CSV fields", lineNo, path.c_str());
+
+        WorkingTraceEntry entry;
+        if (!tryParseInt(fields[0], entry.traceIndex) ||
+                !tryParseInt(fields[2], entry.srcId) ||
+                !tryParseInt(fields[3], entry.dstId) ||
+                !tryParseInt(fields[4], entry.keyBytes) ||
+                !tryParseInt(fields[5], entry.userId))
+            throw cRuntimeError("Invalid integer field in workingTrace line %d in '%s'", lineNo, path.c_str());
+
+        try {
+            entry.arrivalTime = std::stod(fields[1]);
+        }
+        catch (const std::exception&) {
+            throw cRuntimeError("Invalid arrivalTime in workingTrace line %d in '%s'", lineNo, path.c_str());
+        }
+
+        if (!isKnownNode(entry.srcId) || !isKnownNode(entry.dstId) || entry.srcId == entry.dstId)
+            throw cRuntimeError("Invalid endpoints in workingTrace line %d in '%s'", lineNo, path.c_str());
+        if (entry.keyBytes <= 0)
+            throw cRuntimeError("Invalid keyBytes in workingTrace line %d in '%s'", lineNo, path.c_str());
+
+        workingTrace.push_back(entry);
+    }
+
+    if (workingTrace.empty())
+        throw cRuntimeError("workingTrace file '%s' contains no tasks", path.c_str());
+
+    std::sort(workingTrace.begin(), workingTrace.end(), [](const WorkingTraceEntry& a, const WorkingTraceEntry& b) {
+        if (a.arrivalTime != b.arrivalTime)
+            return a.arrivalTime < b.arrivalTime;
+        return a.traceIndex < b.traceIndex;
+    });
+
+    EV_INFO << "[QKDNC] loaded workingTrace file=" << path
+            << ", entries=" << workingTrace.size()
+            << "\n";
+    return true;
+}
+
+void QKDNC::generateWorkingTrace()
+{
+    if (fixedPairs.empty())
+        throw cRuntimeError("Cannot generate workingTrace: fixedPairs is empty");
+
+    int traceCount = par("workingTraceTaskCount").intValue();
+    int keyBytes = par("fixedKeyBytes").intValue();
+    double minInterval = par("fixedInterArrivalMin").doubleValue();
+    double maxInterval = par("fixedInterArrivalMax").doubleValue();
+    if (traceCount <= 0)
+        throw cRuntimeError("workingTraceTaskCount must be positive");
+    if (minInterval <= 0 || maxInterval < minInterval)
+        throw cRuntimeError("Invalid fixed inter-arrival range: min=%g max=%g", minInterval, maxInterval);
+
+    workingTrace.clear();
+    workingTrace.reserve(traceCount);
+    nextWorkingTraceIndex = 0;
+
+    std::vector<simtime_t> nextArrival(fixedPairs.size());
+    simtime_t firstArrival = par("fixedFirstArrival").doubleValue();
+    for (int i = 0; i < (int)fixedPairs.size(); ++i) {
+        nextArrival[i] = firstArrival;
+        if (i > 0)
+            nextArrival[i] += uniform(0, minInterval);
+    }
+
+    for (int traceIndex = 0; traceIndex < traceCount; ++traceIndex) {
+        int pairIndex = 0;
+        for (int i = 1; i < (int)nextArrival.size(); ++i) {
+            if (nextArrival[i] < nextArrival[pairIndex])
+                pairIndex = i;
+        }
+
+        const auto& pair = fixedPairs[pairIndex];
+        workingTrace.push_back({traceIndex, pairIndex, pair.first, pair.second, keyBytes, nextArrival[pairIndex]});
+        nextArrival[pairIndex] += uniform(minInterval, maxInterval);
+    }
+
+    EV_INFO << "[QKDNC] generated workingTrace entries=" << workingTrace.size()
+            << ", pairs=" << fixedPairs.size()
+            << ", perPairInterval=[" << minInterval << "," << maxInterval << "]"
+            << ", keyBytes=" << keyBytes
+            << "\n";
+}
+
+void QKDNC::saveWorkingTrace() const
+{
+    std::string path = workingTracePath();
+
+    std::filesystem::path filePath(path);
+    if (filePath.has_parent_path())
+        std::filesystem::create_directories(filePath.parent_path());
+
+    std::ofstream out(path);
+    if (!out.is_open())
+        throw cRuntimeError("Cannot write workingTrace file '%s'", path.c_str());
+
+    out << "traceIndex,arrivalTime,srcId,dstId,keyBytes,userId\n";
+    out << std::setprecision(12);
+    for (const auto& entry : workingTrace) {
+        out << entry.traceIndex << ","
+            << entry.arrivalTime.dbl() << ","
+            << entry.srcId << ","
+            << entry.dstId << ","
+            << entry.keyBytes << ","
+            << entry.userId << "\n";
+    }
+
+    EV_INFO << "[QKDNC] saved workingTrace file=" << path << "\n";
+}
+
+void QKDNC::scheduleNextWorkingTraceEntry()
+{
+    if (nextWorkingTraceIndex >= (int)workingTrace.size())
+        return;
+
+    const WorkingTraceEntry& entry = workingTrace[nextWorkingTraceIndex];
+    auto *msg = new cMessage("workingTraceRequest");
+    msg->setKind(WORKING_TRACE_EVENT);
+    scheduleAt(entry.arrivalTime, msg);
+}
+
+void QKDNC::finishWorkingTraceRunIfDone()
+{
+    if (requestMode != "randomPairs")
+        return;
+    if (workingTrace.empty())
+        return;
+    if (nextWorkingTraceIndex < (int)workingTrace.size())
+        return;
+    if (!activeTasks.empty())
+        return;
+
+    EV_INFO << "[QKDNC] t=" << simTime()
+            << " workingTrace completed: processedEntries=" << nextWorkingTraceIndex
+            << ", completedTasks=" << completedTasks
+            << ", droppedTasks=" << droppedTasks
+            << ". Ending simulation.\n";
+    endSimulation();
 }
 
 void QKDNC::processRequest(int userId, int srcId, int dstId, int keyBytes)
@@ -797,6 +990,11 @@ void QKDNC::handleCompletion(LinkCompletion *completion)
         maxCacheWait = std::max(maxCacheWait, wait);
         cacheWaitSamples++;
         cacheWaitVector.record(wait);
+        if (pathEdge >= 0 && pathEdge < (int)edgeTotalCacheWait.size()) {
+            edgeTotalCacheWait[pathEdge] += wait;
+            edgeMaxCacheWait[pathEdge] = std::max(edgeMaxCacheWait[pathEdge], wait);
+            edgeCacheWaitSamples[pathEdge]++;
+        }
     }
 
     for (int cachedEdge : state.cachedEdges) {
@@ -806,6 +1004,7 @@ void QKDNC::handleCompletion(LinkCompletion *completion)
     }
 
     activeTasks.erase(it);
+    finishWorkingTraceRunIfDone();
 }
 
 std::vector<std::vector<int>> QKDNC::findAllShortestPaths(int srcId, int dstId) const
