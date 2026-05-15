@@ -1,0 +1,7 @@
+out/
+*.exe
+*.dll
+*.o
+*.d
+simulations/results/
+simulations/*.elog
