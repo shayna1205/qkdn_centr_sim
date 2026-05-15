@@ -1,0 +1,53 @@
+file 9586 1777542159                                            
+version 3
+run BusyAwareFixed-0-20260430-17:42:39-37396
+attr configname BusyAwareFixed
+attr datetime 20260430-17:42:39
+attr datetimef 20260430-174239
+attr experiment BusyAwareFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 37396
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/cache-metrics-busyaware.sca
+config output-vector-file results/cache-metrics-busyaware.vec
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"busyAware\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 1000s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 700s
+config output-scalar-file results/BusyAwareFixed-0.sca
+config output-vector-file results/BusyAwareFixed-0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 2 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1944 1039 50 776 11 678.707368113567 40 10 28 469.18896101136 6277.6995075916
+1	2983 956 50 776 11 678.707368113567 40 2 10 238 1720
+2	3939 5645 50 776 11 678.707368113567 238 0 18 108 1782
+

@@ -1,0 +1,54 @@
+file 54248 1778319751                                           
+version 3
+run BusyAwareFixed-0-20260509-17:31:26-23188
+attr configname BusyAwareFixed
+attr datetime 20260509-17:31:26
+attr datetimef 20260509-173126
+attr experiment BusyAwareFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 23188
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 1
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"busyAware\""
+config network src.CentralizedQkdnNetwork
+config seed-set 1
+config sim-time-limit 4500s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"3 6 10\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 3600s
+config output-scalar-file results/BusyAwareFixed-20260509-173126.sca
+config output-vector-file results/BusyAwareFixed-seed1-20260509-173126.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1938 6179 62 4155 11 3571.92391203577 208 10 28 2294.6578428624 27083.910453314
+1	8117 6024 62 4155 11 3571.92391203577 208 10 28 2202.635153241 24388.627002277
+2	14141 5644 62 4155 11 3571.92391203577 208 2 10 1245 8935
+3	19785 34461 62 4155 11 3571.92391203577 1245 0 18 519.69951763839 4978.0857009516
+

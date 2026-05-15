@@ -1,0 +1,1400 @@
+version 3
+run RoundRobinFixed-0-20260430-16:49:50-34364
+attr configname RoundRobinFixed
+attr datetime 20260430-16:49:50
+attr datetimef 20260430-164950
+attr experiment RoundRobinFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 34364
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/concurrency-priority-preview.sca
+config output-vector-file results/concurrency-priority-preview.vec
+config sim-time-limit 45s
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 2400s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 1800s
+config output-scalar-file results/RoundRobinFixed-0.sca
+config output-vector-file results/RoundRobinFixed-0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+par CentralizedQkdnNetwork.node[0].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[0].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[0].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[0].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[0].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[0].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[1].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[1].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[1].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[0].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[0].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[0].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[0].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[0].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[0].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[5].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[5].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[5].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[5].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[5].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[5].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[1].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[1].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[1].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[4].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[4].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[4].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[4].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[4].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[4].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[4].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[4].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[4].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[4].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[4].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[4].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[3].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[3].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[3].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[3].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[3].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[3].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[3].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[3].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[3].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[3].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[3].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[3].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[2].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[2].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[2].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[2].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[2].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[2].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[2].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[1].link$o[2].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[2].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[1].link$o[2].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[1].link$o[2].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[1].link$o[2].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[6].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[6].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[6].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[6].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[6].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[6].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[6].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[6].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[6].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[6].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[6].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[6].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[7].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[7].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[7].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[7].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[7].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[7].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[7].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[7].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[7].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[7].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[7].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[7].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[8].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[8].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[8].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[8].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[8].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[8].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[8].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[8].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[8].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[8].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[8].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[8].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[24].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[24].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[24].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[24].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[24].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[24].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[27].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[27].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[27].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[27].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[27].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[27].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[27].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[27].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[27].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[27].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[27].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[27].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[34].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[34].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[34].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[34].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[34].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[34].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[35].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[35].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[35].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[35].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[35].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[35].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[2].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[34].link$o[2].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[2].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[34].link$o[2].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[34].link$o[2].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[34].link$o[2].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[36].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[36].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[36].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[36].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[36].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[36].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[21].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[21].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[21].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[21].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[21].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[21].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[23].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[23].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[23].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[23].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[23].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[23].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[23].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[23].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[23].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[23].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[23].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[23].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[22].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[22].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[22].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[22].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[22].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[22].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[22].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[22].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[22].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[22].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[22].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[22].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[26].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[26].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[26].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[26].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[26].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[26].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[26].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[26].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[26].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[26].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[26].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[26].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[25].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[25].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[25].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[25].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[25].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[25].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[25].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[25].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[25].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[25].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[25].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[25].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[2].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[24].link$o[2].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[2].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[24].link$o[2].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[24].link$o[2].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[2].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[3].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[24].link$o[3].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[3].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[24].link$o[3].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[24].link$o[3].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[24].link$o[3].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[13].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[13].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[13].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[13].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[13].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[13].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[14].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[14].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[14].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[14].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[14].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[14].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[14].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[14].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[14].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[14].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[14].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[14].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[15].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[15].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[15].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[15].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[15].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[15].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[15].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[15].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[15].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[15].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[15].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[15].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[28].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[28].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[28].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[28].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[28].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[28].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[29].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[29].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[29].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[29].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[29].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[29].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[29].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[29].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[29].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[29].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[29].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[29].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[20].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[20].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[20].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[20].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[20].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[20].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[2].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[28].link$o[2].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[2].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[28].link$o[2].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[28].link$o[2].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[28].link$o[2].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[30].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[30].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[30].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[30].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[30].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[30].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[30].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[30].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[30].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[30].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[30].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[30].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[31].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[31].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[31].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[31].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[31].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[31].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[31].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[31].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[31].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[31].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[31].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[31].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[32].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[32].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[32].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[32].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[32].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[32].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[32].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[32].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[32].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[32].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[32].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[32].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[33].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[33].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[33].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[33].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[33].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[33].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[5].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[5].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[5].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[5].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[5].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[5].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[9].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[9].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[9].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[9].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[9].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[9].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[16].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[16].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[16].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[16].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[16].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[16].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[16].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[16].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[16].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[16].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[16].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[16].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[2].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[13].link$o[2].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[2].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[13].link$o[2].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[13].link$o[2].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[2].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[3].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[13].link$o[3].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[3].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[13].link$o[3].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[13].link$o[3].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[13].link$o[3].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[19].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[19].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[19].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[19].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[19].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[19].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[19].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[19].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[19].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[19].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[19].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[19].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[18].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[18].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[18].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[18].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[18].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[18].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[18].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[18].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[18].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[18].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[18].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[18].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[17].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[17].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[17].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[17].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[17].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[17].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[17].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[17].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[17].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[17].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[17].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[17].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[20].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[20].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[20].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[20].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[20].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[20].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[2].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[9].link$o[2].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[2].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[9].link$o[2].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[9].link$o[2].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[9].link$o[2].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[10].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[10].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[10].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[10].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[10].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[10].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[10].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[10].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[10].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[10].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[10].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[10].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[11].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[11].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[11].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[11].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[11].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[11].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[11].link$o[1].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[11].link$o[1].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[11].link$o[1].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[11].link$o[1].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[11].link$o[1].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[11].link$o[1].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[12].link$o[0].channel typename "\"src.CentralizedQkdnNetwork.Link\""
+par CentralizedQkdnNetwork.node[12].link$o[0].channel disabled false
+attr mutable ""
+par CentralizedQkdnNetwork.node[12].link$o[0].channel delay 0s
+attr mutable ""
+attr unit s
+par CentralizedQkdnNetwork.node[12].link$o[0].channel datarate 8000bps
+attr mutable ""
+attr unit bps
+par CentralizedQkdnNetwork.node[12].link$o[0].channel ber 0
+attr mutable ""
+par CentralizedQkdnNetwork.node[12].link$o[0].channel per 0
+attr mutable ""
+par CentralizedQkdnNetwork.controller typename "\"src.QKDNC\""
+par CentralizedQkdnNetwork.controller edgeFile "\"D:/omnetppprojects/38edges.txt\""
+par CentralizedQkdnNetwork.controller nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+par CentralizedQkdnNetwork.controller requestMode "\"fixedPairs\""
+par CentralizedQkdnNetwork.controller pathSelection "\"roundRobin\""
+par CentralizedQkdnNetwork.controller fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+par CentralizedQkdnNetwork.controller fixedFirstArrival 1s
+attr unit s
+par CentralizedQkdnNetwork.controller fixedInterArrivalMin 30s
+attr unit s
+par CentralizedQkdnNetwork.controller fixedInterArrivalMax 180s
+attr unit s
+par CentralizedQkdnNetwork.controller fixedKeyBytes 10000
+par CentralizedQkdnNetwork.controller randomInterArrivalOptions "\"10 30 60\""
+par CentralizedQkdnNetwork.controller randomMinKeyBytes 1024
+par CentralizedQkdnNetwork.controller randomMaxKeyBytes 10240
+par CentralizedQkdnNetwork.controller trafficEndTime 1800s
+attr unit s
+par CentralizedQkdnNetwork.controller bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.controller generatedTasks 6
+scalar CentralizedQkdnNetwork.controller completedTasks 6
+scalar CentralizedQkdnNetwork.controller droppedTasks 0
+scalar CentralizedQkdnNetwork.controller avgTaskDelay 21.666666666667
+scalar CentralizedQkdnNetwork.controller maxTaskDelay 40
+scalar CentralizedQkdnNetwork.controller avgCacheWait 4.4444444444444
+scalar CentralizedQkdnNetwork.controller maxCacheWait 30
+scalar CentralizedQkdnNetwork.controller edge1.useCount 2
+scalar CentralizedQkdnNetwork.controller edge1.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge2.useCount 4
+scalar CentralizedQkdnNetwork.controller edge2.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge3.useCount 0
+scalar CentralizedQkdnNetwork.controller edge3.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge4.useCount 0
+scalar CentralizedQkdnNetwork.controller edge4.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge5.useCount 0
+scalar CentralizedQkdnNetwork.controller edge5.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge6.useCount 2
+scalar CentralizedQkdnNetwork.controller edge6.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge7.useCount 2
+scalar CentralizedQkdnNetwork.controller edge7.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge8.useCount 2
+scalar CentralizedQkdnNetwork.controller edge8.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge9.useCount 2
+scalar CentralizedQkdnNetwork.controller edge9.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge10.useCount 1
+scalar CentralizedQkdnNetwork.controller edge10.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge11.useCount 1
+scalar CentralizedQkdnNetwork.controller edge11.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge12.useCount 0
+scalar CentralizedQkdnNetwork.controller edge12.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge13.useCount 0
+scalar CentralizedQkdnNetwork.controller edge13.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge14.useCount 1
+scalar CentralizedQkdnNetwork.controller edge14.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge15.useCount 1
+scalar CentralizedQkdnNetwork.controller edge15.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge16.useCount 1
+scalar CentralizedQkdnNetwork.controller edge16.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge17.useCount 1
+scalar CentralizedQkdnNetwork.controller edge17.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge18.useCount 1
+scalar CentralizedQkdnNetwork.controller edge18.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge19.useCount 1
+scalar CentralizedQkdnNetwork.controller edge19.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge20.useCount 0
+scalar CentralizedQkdnNetwork.controller edge20.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge21.useCount 0
+scalar CentralizedQkdnNetwork.controller edge21.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge22.useCount 0
+scalar CentralizedQkdnNetwork.controller edge22.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge23.useCount 0
+scalar CentralizedQkdnNetwork.controller edge23.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge24.useCount 0
+scalar CentralizedQkdnNetwork.controller edge24.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge25.useCount 0
+scalar CentralizedQkdnNetwork.controller edge25.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge26.useCount 0
+scalar CentralizedQkdnNetwork.controller edge26.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge27.useCount 0
+scalar CentralizedQkdnNetwork.controller edge27.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge28.useCount 0
+scalar CentralizedQkdnNetwork.controller edge28.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge29.useCount 4
+scalar CentralizedQkdnNetwork.controller edge29.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge30.useCount 3
+scalar CentralizedQkdnNetwork.controller edge30.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge31.useCount 3
+scalar CentralizedQkdnNetwork.controller edge31.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge32.useCount 1
+scalar CentralizedQkdnNetwork.controller edge32.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge33.useCount 1
+scalar CentralizedQkdnNetwork.controller edge33.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge34.useCount 1
+scalar CentralizedQkdnNetwork.controller edge34.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge35.useCount 1
+scalar CentralizedQkdnNetwork.controller edge35.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge36.useCount 0
+scalar CentralizedQkdnNetwork.controller edge36.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge37.useCount 0
+scalar CentralizedQkdnNetwork.controller edge37.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge38.useCount 0
+scalar CentralizedQkdnNetwork.controller edge38.estimatedQueueDepthAtEnd 0
+par CentralizedQkdnNetwork.node[0] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[0] nodeIndex 0
+scalar CentralizedQkdnNetwork.node[0] receivedSubtasks 6
+scalar CentralizedQkdnNetwork.node[0] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[0] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[0] completedSubtasks 6
+scalar CentralizedQkdnNetwork.node[0] maxActiveSubtasks 2
+par CentralizedQkdnNetwork.node[1] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[1] nodeIndex 1
+scalar CentralizedQkdnNetwork.node[1] receivedSubtasks 2
+scalar CentralizedQkdnNetwork.node[1] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[1] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[1] completedSubtasks 2
+scalar CentralizedQkdnNetwork.node[1] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[2] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[2] nodeIndex 2
+scalar CentralizedQkdnNetwork.node[2] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[2] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[2] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[2] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[2] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[3] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[3] nodeIndex 3
+scalar CentralizedQkdnNetwork.node[3] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[3] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[3] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[3] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[3] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[4] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[4] nodeIndex 4
+scalar CentralizedQkdnNetwork.node[4] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[4] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[4] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[4] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[4] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[5] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[5] nodeIndex 5
+scalar CentralizedQkdnNetwork.node[5] receivedSubtasks 4
+scalar CentralizedQkdnNetwork.node[5] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[5] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[5] completedSubtasks 4
+scalar CentralizedQkdnNetwork.node[5] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[6] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[6] nodeIndex 6
+scalar CentralizedQkdnNetwork.node[6] receivedSubtasks 2
+scalar CentralizedQkdnNetwork.node[6] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[6] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[6] completedSubtasks 2
+scalar CentralizedQkdnNetwork.node[6] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[7] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[7] nodeIndex 7
+scalar CentralizedQkdnNetwork.node[7] receivedSubtasks 2
+scalar CentralizedQkdnNetwork.node[7] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[7] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[7] completedSubtasks 2
+scalar CentralizedQkdnNetwork.node[7] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[8] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[8] nodeIndex 8
+scalar CentralizedQkdnNetwork.node[8] receivedSubtasks 2
+scalar CentralizedQkdnNetwork.node[8] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[8] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[8] completedSubtasks 2
+scalar CentralizedQkdnNetwork.node[8] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[9] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[9] nodeIndex 9
+scalar CentralizedQkdnNetwork.node[9] receivedSubtasks 3
+scalar CentralizedQkdnNetwork.node[9] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[9] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[9] completedSubtasks 3
+scalar CentralizedQkdnNetwork.node[9] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[10] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[10] nodeIndex 10
+scalar CentralizedQkdnNetwork.node[10] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[10] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[10] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[10] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[10] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[11] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[11] nodeIndex 11
+scalar CentralizedQkdnNetwork.node[11] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[11] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[11] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[11] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[11] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[12] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[12] nodeIndex 12
+scalar CentralizedQkdnNetwork.node[12] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[12] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[12] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[12] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[12] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[13] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[13] nodeIndex 13
+scalar CentralizedQkdnNetwork.node[13] receivedSubtasks 2
+scalar CentralizedQkdnNetwork.node[13] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[13] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[13] completedSubtasks 2
+scalar CentralizedQkdnNetwork.node[13] maxActiveSubtasks 2
+par CentralizedQkdnNetwork.node[14] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[14] nodeIndex 14
+scalar CentralizedQkdnNetwork.node[14] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[14] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[14] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[14] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[14] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[15] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[15] nodeIndex 15
+scalar CentralizedQkdnNetwork.node[15] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[15] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[15] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[15] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[15] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[16] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[16] nodeIndex 16
+scalar CentralizedQkdnNetwork.node[16] receivedSubtasks 3
+scalar CentralizedQkdnNetwork.node[16] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[16] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[16] completedSubtasks 3
+scalar CentralizedQkdnNetwork.node[16] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[17] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[17] nodeIndex 17
+scalar CentralizedQkdnNetwork.node[17] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[17] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[17] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[17] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[17] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[18] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[18] nodeIndex 18
+scalar CentralizedQkdnNetwork.node[18] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[18] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[18] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[18] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[18] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[19] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[19] nodeIndex 19
+scalar CentralizedQkdnNetwork.node[19] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[19] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[19] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[19] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[19] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[20] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[20] nodeIndex 20
+scalar CentralizedQkdnNetwork.node[20] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[20] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[20] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[20] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[20] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[21] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[21] nodeIndex 21
+scalar CentralizedQkdnNetwork.node[21] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[21] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[21] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[21] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[21] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[22] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[22] nodeIndex 22
+scalar CentralizedQkdnNetwork.node[22] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[22] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[22] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[22] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[22] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[23] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[23] nodeIndex 23
+scalar CentralizedQkdnNetwork.node[23] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[23] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[23] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[23] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[23] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[24] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[24] nodeIndex 24
+scalar CentralizedQkdnNetwork.node[24] receivedSubtasks 2
+scalar CentralizedQkdnNetwork.node[24] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[24] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[24] completedSubtasks 2
+scalar CentralizedQkdnNetwork.node[24] maxActiveSubtasks 2
+par CentralizedQkdnNetwork.node[25] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[25] nodeIndex 25
+scalar CentralizedQkdnNetwork.node[25] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[25] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[25] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[25] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[25] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[26] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[26] nodeIndex 26
+scalar CentralizedQkdnNetwork.node[26] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[26] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[26] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[26] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[26] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[27] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[27] nodeIndex 27
+scalar CentralizedQkdnNetwork.node[27] receivedSubtasks 1
+scalar CentralizedQkdnNetwork.node[27] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[27] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[27] completedSubtasks 1
+scalar CentralizedQkdnNetwork.node[27] maxActiveSubtasks 1
+par CentralizedQkdnNetwork.node[28] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[28] nodeIndex 28
+scalar CentralizedQkdnNetwork.node[28] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[28] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[28] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[28] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[28] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[29] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[29] nodeIndex 29
+scalar CentralizedQkdnNetwork.node[29] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[29] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[29] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[29] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[29] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[30] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[30] nodeIndex 30
+scalar CentralizedQkdnNetwork.node[30] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[30] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[30] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[30] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[30] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[31] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[31] nodeIndex 31
+scalar CentralizedQkdnNetwork.node[31] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[31] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[31] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[31] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[31] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[32] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[32] nodeIndex 32
+scalar CentralizedQkdnNetwork.node[32] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[32] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[32] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[32] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[32] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[33] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[33] nodeIndex 33
+scalar CentralizedQkdnNetwork.node[33] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[33] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[33] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[33] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[33] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[34] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[34] nodeIndex 34
+scalar CentralizedQkdnNetwork.node[34] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[34] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[34] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[34] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[34] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[35] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[35] nodeIndex 35
+scalar CentralizedQkdnNetwork.node[35] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[35] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[35] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[35] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[35] maxActiveSubtasks 0
+par CentralizedQkdnNetwork.node[36] typename "\"src.QkdnNode\""
+par CentralizedQkdnNetwork.node[36] nodeIndex 36
+scalar CentralizedQkdnNetwork.node[36] receivedSubtasks 0
+scalar CentralizedQkdnNetwork.node[36] queuedSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[36] activeSubtasksAtEnd 0
+scalar CentralizedQkdnNetwork.node[36] completedSubtasks 0
+scalar CentralizedQkdnNetwork.node[36] maxActiveSubtasks 0
+par CentralizedQkdnNetwork typename "\"src.CentralizedQkdnNetwork\""
+par CentralizedQkdnNetwork numNodes 37
+par CentralizedQkdnNetwork bitRateBps 8000bps
+attr unit bps
+

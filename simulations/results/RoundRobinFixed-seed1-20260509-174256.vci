@@ -1,0 +1,54 @@
+file 55312 1778394333                                           
+version 3
+run RoundRobinFixed-0-20260509-17:42:56-43404
+attr configname RoundRobinFixed
+attr datetime 20260509-17:42:56
+attr datetimef 20260509-174256
+attr experiment RoundRobinFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 43404
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 1
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config seed-set 1
+config sim-time-limit 4500s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"3 6 10\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 3600s
+config output-scalar-file results/RoundRobinFixed-20260509-174256.sca
+config output-vector-file results/RoundRobinFixed-seed1-20260509-174256.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1944 6416 62 4273 11 3575.01006268384 208 10 36 2433.0312164877 31364.983783355
+1	8360 6183 62 4273 11 3575.01006268384 208 10 36 2296.9865345717 27281.338827089
+2	14543 5635 62 4273 11 3575.01006268384 208 2 10 1245 8935
+3	20178 35132 62 4273 11 3575.01006268384 1245 0 26 912.82003340213 8569.9389374068
+

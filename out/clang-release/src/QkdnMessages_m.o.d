@@ -1,0 +1,5 @@
+out/clang-release//src/QkdnMessages_m.o: src/QkdnMessages_m.cc \
+  src/QkdnMessages_m.h \
+  D:/omnetpp-6.3.0-windows-x86_64/omnetpp-6.3.0/include/omnetpp.h
+src/QkdnMessages_m.h:
+D:/omnetpp-6.3.0-windows-x86_64/omnetpp-6.3.0/include/omnetpp.h:

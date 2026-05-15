@@ -1,0 +1,58 @@
+file 551330 1778482088                                          
+version 3
+run RoundRobinRandom-5-20260511-14:48:03-49408
+attr configname RoundRobinRandom
+attr datetime 20260511-14:48:03
+attr datetimef 20260511-144803
+attr experiment RoundRobinRandom
+attr inifile omnetpp.ini
+attr iterationvars $interArrival=1
+attr iterationvarsd interArrival=1
+attr iterationvarsf interArrival=1-
+attr measurement $interArrival=1
+attr network src.CentralizedQkdnNetwork
+attr processid 49408
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 5
+attr seedset 0
+itervar interArrival 1
+config repeat 5
+config *.controller.requestMode "\"randomPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.randomInterArrivalOptions "\"1\""
+config network src.CentralizedQkdnNetwork
+config repeat 5
+config seed-set 0
+config sim-time-limit 4500s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"1 3 6\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 3600s
+config output-scalar-file results/RoundRobinRandom-interArrival=1--seed0-20260511-144803.sca
+config output-vector-file results/RoundRobinRandom-interArrival=1--seed0-20260511-144803.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	2151 67324 43 94822 6.883 4499.789 2653 1.039 2582.789 1890891.208 2646712983.3501
+1	69475 67079 43 94822 6.883 4499.789 2653 1.039 2578.809 1800166.502 2490504377.9197
+2	136554 52037 43 94822 6.883 4499.789 2653 1 15 14897 104977
+3	188591 362737 43 94822 6.883 4499.789 14897 0 2572.763 8364157.0999999 10733179499.438
+

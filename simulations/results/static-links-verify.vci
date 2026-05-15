@@ -1,0 +1,50 @@
+file 94480 1777533034                                           
+version 3
+run RoundRobinFixed-0-20260430-15:10:34-25060
+attr configname RoundRobinFixed
+attr datetime 20260430-15:10:34
+attr datetimef 20260430-151034
+attr experiment RoundRobinFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 25060
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/static-links-verify.sca
+config output-vector-file results/static-links-verify.vec
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 2400s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 2-35 6-34 22-21 3-37 13-36\""
+config *.controller.fixedInterArrivalMin 20s
+config *.controller.fixedInterArrivalMax 60s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 1800s
+config output-scalar-file results/RoundRobinFixed-0.sca
+config output-vector-file results/RoundRobinFixed-0.vec
+config record-eventlog false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 2 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1820 9408 46 4919 51.95254009217 1815.12468853034 263 10 25.93055197969 3609.1956602503 53866.680829161
+1	11228 7255 46 4919 51.95254009217 1815.12468853034 263 6 10 2328 21164
+2	18483 75995 46 4919 51.95254009217 1815.12468853034 2328 0 15.93055197969 5978.5704776556 46456.19746673
+

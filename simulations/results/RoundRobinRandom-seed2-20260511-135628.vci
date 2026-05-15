@@ -1,0 +1,56 @@
+file 210553 1778479000                                          
+version 3
+run RoundRobinRandom-2-20260511-13:56:28-30180
+attr configname RoundRobinRandom
+attr datetime 20260511-13:56:28
+attr datetimef 20260511-135628
+attr experiment RoundRobinRandom
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 30180
+attr repetition 2
+attr replication #2
+attr resultdir results
+attr runnumber 2
+attr seedset 2
+config repeat 5
+config *.controller.requestMode "\"randomPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config repeat 5
+config seed-set 2
+config sim-time-limit 4500s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"1 3 6\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 3600s
+config output-scalar-file results/RoundRobinRandom-seed2-20260511-135628.sca
+config output-vector-file results/RoundRobinRandom-seed2-20260511-135628.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1989 25599 25 24130 4.538 3605.75 1093 1.038 46.963 11501.999 181097.775037
+1	27588 25596 25 24130 4.538 3605.75 1093 1.038 46.963 11291.583 175987.812177
+2	53184 21033 25 24130 4.538 3605.75 1093 1 15 6387 46299
+3	74217 136334 25 24130 4.538 3605.75 6387 0 41.944 25065.636 356361.11704
+

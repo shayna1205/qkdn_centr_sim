@@ -1,0 +1,52 @@
+file 25051 1778210283                                           
+version 3
+run BusyAwareFixed-0-20260508-10:41:05-9376
+attr configname BusyAwareFixed
+attr datetime 20260508-10:41:05
+attr datetimef 20260508-104105
+attr experiment BusyAwareFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 9376
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 1
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"busyAware\""
+config network src.CentralizedQkdnNetwork
+config seed-set 1
+config sim-time-limit 2000s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 1800s
+config output-scalar-file results/BusyAwareFixed-0.sca
+config output-vector-file results/BusyAwareFixed-0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 2 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1836 3099 62 2159 11 1801.135506431107 109 10 28 1205.1568754413 14442.555438579
+1	4935 2866 62 2159 11 1801.135506431107 109 2 10 650 4654
+2	7801 17248 62 2159 11 1801.135506431107 650 0 18 246.23036803772 2787.8745758953
+

@@ -1,0 +1,54 @@
+file 2076 1778144217                                            
+version 3
+run RoundRobinFixed-0-20260507-16:56:57-36460
+attr configname RoundRobinFixed
+attr datetime 20260507-16:56:57
+attr datetimef 20260507-165657
+attr experiment RoundRobinFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 36460
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/edge-red-preview.sca
+config output-vector-file results/edge-red-preview.vec
+config sim-time-limit 12s
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 1000s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 700s
+config output-scalar-file results/RoundRobinFixed-0.sca
+config output-vector-file results/RoundRobinFixed-0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 2 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1963 12 50 50 11 11 1 10 10 10 100
+1	1975 11 50 50 11 11 1 8 8 8 64
+2	1986 88 50 50 11 11 8 0 0 0 0
+

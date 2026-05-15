@@ -1,0 +1,51 @@
+file 24064 1777535505                                           
+version 3
+run RoundRobinFixed-0-20260430-15:51:45-19736
+attr configname RoundRobinFixed
+attr datetime 20260430-15:51:45
+attr datetimef 20260430-155145
+attr experiment RoundRobinFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 19736
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/fixedpairs-names-verify.sca
+config output-vector-file results/fixedpairs-names-verify.vec
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 2400s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"北京1-上海 北京1-合肥 北京1-济南 北京1-武汉 北京1-广州 北京1-成都\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 1800s
+config output-scalar-file results/RoundRobinFixed-0.sca
+config output-vector-file results/RoundRobinFixed-0.vec
+config record-eventlog false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 2 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1929 3009 50 1319 11 1789.986270960886 101 10 40 1224.0307544172 17091.693021455
+1	4938 2617 50 1319 11 1789.986270960886 101 2 10 609 4397
+2	7555 16507 50 1319 11 1789.986270960886 609 0 30 527.30633476051 6691.9572709771
+

@@ -1,0 +1,202 @@
+file 363842 1777517869                                          
+version 3
+run RoundRobinFixed-0-20260430-10:57:49-25228
+attr configname RoundRobinFixed
+attr datetime 20260430-10:57:49
+attr datetimef 20260430-105749
+attr experiment RoundRobinFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 25228
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/roundrobin-file-topology.sca
+config output-vector-file results/roundrobin-file-topology.vec
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 2400s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 2-35 6-34 22-21 3-37 13-36\""
+config *.controller.fixedInterArrivalMin 20s
+config *.controller.fixedInterArrivalMax 60s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 1800s
+config output-scalar-file results/RoundRobinFixed-0.sca
+config output-vector-file results/RoundRobinFixed-0.vec
+config record-eventlog false
+
+vector 0 CentralizedQkdnNetwork.qkr[0] qkrQueueLength ETV
+vector 1 CentralizedQkdnNetwork.qkr[1] qkrQueueLength ETV
+vector 2 CentralizedQkdnNetwork.qkr[2] qkrQueueLength ETV
+vector 3 CentralizedQkdnNetwork.qkr[3] qkrQueueLength ETV
+vector 4 CentralizedQkdnNetwork.qkr[4] qkrQueueLength ETV
+vector 5 CentralizedQkdnNetwork.qkr[5] qkrQueueLength ETV
+vector 6 CentralizedQkdnNetwork.qkr[6] qkrQueueLength ETV
+vector 7 CentralizedQkdnNetwork.qkr[7] qkrQueueLength ETV
+vector 8 CentralizedQkdnNetwork.qkr[8] qkrQueueLength ETV
+vector 9 CentralizedQkdnNetwork.qkr[9] qkrQueueLength ETV
+vector 10 CentralizedQkdnNetwork.qkr[10] qkrQueueLength ETV
+vector 11 CentralizedQkdnNetwork.qkr[11] qkrQueueLength ETV
+vector 12 CentralizedQkdnNetwork.qkr[12] qkrQueueLength ETV
+vector 13 CentralizedQkdnNetwork.qkr[13] qkrQueueLength ETV
+vector 14 CentralizedQkdnNetwork.qkr[14] qkrQueueLength ETV
+vector 15 CentralizedQkdnNetwork.qkr[15] qkrQueueLength ETV
+vector 16 CentralizedQkdnNetwork.qkr[16] qkrQueueLength ETV
+vector 17 CentralizedQkdnNetwork.qkr[17] qkrQueueLength ETV
+vector 18 CentralizedQkdnNetwork.qkr[18] qkrQueueLength ETV
+vector 19 CentralizedQkdnNetwork.qkr[19] qkrQueueLength ETV
+vector 20 CentralizedQkdnNetwork.qkr[20] qkrQueueLength ETV
+vector 21 CentralizedQkdnNetwork.qkr[21] qkrQueueLength ETV
+vector 22 CentralizedQkdnNetwork.qkr[22] qkrQueueLength ETV
+vector 23 CentralizedQkdnNetwork.qkr[23] qkrQueueLength ETV
+vector 24 CentralizedQkdnNetwork.qkr[24] qkrQueueLength ETV
+vector 25 CentralizedQkdnNetwork.qkr[25] qkrQueueLength ETV
+vector 26 CentralizedQkdnNetwork.qkr[26] qkrQueueLength ETV
+vector 27 CentralizedQkdnNetwork.qkr[27] qkrQueueLength ETV
+vector 28 CentralizedQkdnNetwork.qkr[28] qkrQueueLength ETV
+vector 29 CentralizedQkdnNetwork.qkr[29] qkrQueueLength ETV
+vector 30 CentralizedQkdnNetwork.qkr[30] qkrQueueLength ETV
+vector 31 CentralizedQkdnNetwork.qkr[31] qkrQueueLength ETV
+vector 32 CentralizedQkdnNetwork.qkr[32] qkrQueueLength ETV
+vector 33 CentralizedQkdnNetwork.qkr[33] qkrQueueLength ETV
+vector 34 CentralizedQkdnNetwork.qkr[34] qkrQueueLength ETV
+vector 35 CentralizedQkdnNetwork.qkr[35] qkrQueueLength ETV
+vector 36 CentralizedQkdnNetwork.qkr[36] qkrQueueLength ETV
+vector 37 CentralizedQkdnNetwork.qkr[37] qkrQueueLength ETV
+vector 38 CentralizedQkdnNetwork.qkd[0] cacheBytes ETV
+vector 39 CentralizedQkdnNetwork.qkd[1] cacheBytes ETV
+vector 40 CentralizedQkdnNetwork.qkd[2] cacheBytes ETV
+vector 41 CentralizedQkdnNetwork.qkd[3] cacheBytes ETV
+vector 42 CentralizedQkdnNetwork.qkd[4] cacheBytes ETV
+vector 43 CentralizedQkdnNetwork.qkd[5] cacheBytes ETV
+vector 44 CentralizedQkdnNetwork.qkd[6] cacheBytes ETV
+vector 45 CentralizedQkdnNetwork.qkd[7] cacheBytes ETV
+vector 46 CentralizedQkdnNetwork.qkd[8] cacheBytes ETV
+vector 47 CentralizedQkdnNetwork.qkd[9] cacheBytes ETV
+vector 48 CentralizedQkdnNetwork.qkd[10] cacheBytes ETV
+vector 49 CentralizedQkdnNetwork.qkd[11] cacheBytes ETV
+vector 50 CentralizedQkdnNetwork.qkd[12] cacheBytes ETV
+vector 51 CentralizedQkdnNetwork.qkd[13] cacheBytes ETV
+vector 52 CentralizedQkdnNetwork.qkd[14] cacheBytes ETV
+vector 53 CentralizedQkdnNetwork.qkd[15] cacheBytes ETV
+vector 54 CentralizedQkdnNetwork.qkd[16] cacheBytes ETV
+vector 55 CentralizedQkdnNetwork.qkd[17] cacheBytes ETV
+vector 56 CentralizedQkdnNetwork.qkd[18] cacheBytes ETV
+vector 57 CentralizedQkdnNetwork.qkd[19] cacheBytes ETV
+vector 58 CentralizedQkdnNetwork.qkd[20] cacheBytes ETV
+vector 59 CentralizedQkdnNetwork.qkd[21] cacheBytes ETV
+vector 60 CentralizedQkdnNetwork.qkd[22] cacheBytes ETV
+vector 61 CentralizedQkdnNetwork.qkd[23] cacheBytes ETV
+vector 62 CentralizedQkdnNetwork.qkd[24] cacheBytes ETV
+vector 63 CentralizedQkdnNetwork.qkd[25] cacheBytes ETV
+vector 64 CentralizedQkdnNetwork.qkd[26] cacheBytes ETV
+vector 65 CentralizedQkdnNetwork.qkd[27] cacheBytes ETV
+vector 66 CentralizedQkdnNetwork.qkd[28] cacheBytes ETV
+vector 67 CentralizedQkdnNetwork.qkd[29] cacheBytes ETV
+vector 68 CentralizedQkdnNetwork.qkd[30] cacheBytes ETV
+vector 69 CentralizedQkdnNetwork.qkd[31] cacheBytes ETV
+vector 70 CentralizedQkdnNetwork.qkd[32] cacheBytes ETV
+vector 71 CentralizedQkdnNetwork.qkd[33] cacheBytes ETV
+vector 72 CentralizedQkdnNetwork.qkd[34] cacheBytes ETV
+vector 73 CentralizedQkdnNetwork.qkd[35] cacheBytes ETV
+vector 74 CentralizedQkdnNetwork.qkd[36] cacheBytes ETV
+vector 75 CentralizedQkdnNetwork.qkd[37] cacheBytes ETV
+vector 76 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 77 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 78 CentralizedQkdnNetwork.controller cacheWait ETV
+0	6287 9 0 0 0 0 1 0 0 0 0
+1	6296 2385 0 19568 0 1759.125771587714 87 0 1 43 43
+2	8681 2445 0 20042 0 1799.74055811763 89 0 1 44 44
+3	11126 2445 0 20041 0 1799.74055811763 89 0 1 44 44
+4	13571 2445 0 20040 0 1799.74055811763 89 0 1 44 44
+5	16016 4824 0 20060 0 1805.12468853034 175 0 1 87 87
+6	20840 4824 0 20061 0 1805.12468853034 175 0 1 87 87
+7	25664 4824 0 20062 0 1805.12468853034 175 0 1 87 87
+8	30488 4824 0 20063 0 1805.12468853034 175 0 1 87 87
+9	35312 7259 0 20064 0 1805.12468853034 263 0 2 145 159
+10	42571 7524 0 20065 0 1805.12468853034 263 0 2 145 159
+11	50095 2528 0 19614 0 1767.875623218717 89 0 1 44 44
+12	52623 2534 0 20049 0 1799.74055811763 89 0 1 44 44
+13	55157 2430 0 19754 0 1776.434329273174 85 0 1 42 42
+14	57587 2430 0 19755 0 1776.434329273174 85 0 1 42 42
+15	60017 2430 0 19756 0 1776.434329273174 85 0 1 42 42
+16	62447 2430 0 19757 0 1776.434329273174 85 0 1 42 42
+17	64877 2430 0 19758 0 1776.434329273174 85 0 1 42 42
+18	67307 4947 0 19781 0 1777.875623218717 173 0 1 86 86
+19	72254 2718 0 19904 0 1787.800365695731 95 0 1 47 47
+20	74972 2718 0 19905 0 1787.800365695731 95 0 1 47 47
+21	77690 2718 0 19906 0 1787.800365695731 95 0 1 47 47
+22	80408 10 0 0 0 0 1 0 0 0 0
+23	80418 10 0 0 0 0 1 0 0 0 0
+24	80428 2718 0 19907 0 1787.800365695731 95 0 1 47 47
+25	83146 2718 0 19908 0 1787.800365695731 95 0 1 47 47
+26	85864 2718 0 19909 0 1787.800365695731 95 0 1 47 47
+27	88582 2718 0 19910 0 1787.800365695731 95 0 1 47 47
+28	91300 5178 0 19901 0 1787.800365695731 181 0 1 90 90
+29	96478 7698 0 19902 0 1787.800365695731 269 0 2 154 174
+30	104176 7698 0 19903 0 1787.800365695731 269 0 2 154 174
+31	111874 4889 0 19760 0 1776.434329273174 171 0 1 85 85
+32	116763 4889 0 19761 0 1776.434329273174 171 0 1 85 85
+33	121652 4889 0 19762 0 1776.434329273174 171 0 1 85 85
+34	126541 4889 0 19763 0 1776.434329273174 171 0 1 85 85
+35	131430 2528 0 19608 0 1767.875623218717 89 0 1 44 44
+36	133958 2528 0 19607 0 1767.875623218717 89 0 1 44 44
+37	136486 2528 0 19606 0 1767.875623218717 89 0 1 44 44
+38	139014 10 0 0 0 0 1 0 0 0 0
+39	139024 2648 0 19667 0 1769.125771587714 87 0 10000 430000 4300000000
+40	141672 2715 0 20155 0 1815.12468853034 89 0 10000 440000 4400000000
+41	144387 2715 0 20156 0 1815.12468853034 89 0 10000 440000 4400000000
+42	147102 2715 0 20157 0 1815.12468853034 89 0 10000 440000 4400000000
+43	149817 5358 0 20158 0 1815.12468853034 175 0 10000 870000 8700000000
+44	155175 5358 0 20159 0 1815.12468853034 175 0 10000 870000 8700000000
+45	160533 5358 0 20160 0 1815.12468853034 175 0 10000 870000 8700000000
+46	165891 5358 0 20161 0 1815.12468853034 175 0 10000 870000 8700000000
+47	171249 8065 0 20162 0 1815.12468853034 263 0 20000 1330000 13500000000
+48	179314 3319 0 19752 0 1772.58981017396 109 0 10000 540000 5400000000
+49	182633 2216 0 19848 0 1782.58981017396 73 0 10000 360000 3600000000
+50	184849 1429 0 20163 0 1815.12468853034 47 0 10000 230000 2300000000
+51	186278 2600 0 19933 0 1787.875623218717 85 0 10000 420000 4200000000
+52	188878 2600 0 19934 0 1787.875623218717 85 0 10000 420000 4200000000
+53	191478 2600 0 19935 0 1787.875623218717 85 0 10000 420000 4200000000
+54	194078 2600 0 19936 0 1787.875623218717 85 0 10000 420000 4200000000
+55	196678 2600 0 19937 0 1787.875623218717 85 0 10000 420000 4200000000
+56	199278 4264 0 19849 0 1782.58981017396 139 0 10000 690000 6900000000
+57	203542 2911 0 20030 0 1797.800365695731 95 0 10000 470000 4700000000
+58	206453 2911 0 20031 0 1797.800365695731 95 0 10000 470000 4700000000
+59	209364 2911 0 20032 0 1797.800365695731 95 0 10000 470000 4700000000
+60	212275 10 0 0 0 0 1 0 0 0 0
+61	212285 10 0 0 0 0 1 0 0 0 0
+62	212295 2911 0 20033 0 1797.800365695731 95 0 10000 470000 4700000000
+63	215206 2911 0 20034 0 1797.800365695731 95 0 10000 470000 4700000000
+64	218117 2911 0 20035 0 1797.800365695731 95 0 10000 470000 4700000000
+65	221028 1845 0 19096 0 1720.700953658672 61 0 10000 300000 3000000000
+66	222873 5547 0 20036 0 1797.800365695731 181 0 10000 900000 9000000000
+67	228420 8250 0 20037 0 1797.800365695731 269 0 20000 1360000 13800000000
+68	236670 3816 0 20038 0 1797.800365695731 125 0 10000 620000 6200000000
+69	240486 5235 0 19938 0 1787.875623218717 171 0 10000 850000 8500000000
+70	245721 5235 0 19939 0 1787.875623218717 171 0 10000 850000 8500000000
+71	250956 5235 0 19940 0 1787.875623218717 171 0 10000 850000 8500000000
+72	256191 2109 0 19941 0 1787.875623218717 69 0 10000 340000 3400000000
+73	258300 2708 0 19852 0 1782.58981017396 89 0 10000 440000 4400000000
+74	261008 2708 0 19853 0 1782.58981017396 89 0 10000 440000 4400000000
+75	263716 2708 0 19854 0 1782.58981017396 89 0 10000 440000 4400000000
+76	266424 9846 90 20135 51.95254009217 1815.12468853034 263 10 25.93055197969 3609.1956602503 53866.680829161
+77	276270 7693 90 20135 51.95254009217 1815.12468853034 263 6 10 2328 21164
+78	283963 79877 90 20135 51.95254009217 1815.12468853034 2328 0 15.93055197969 5978.5704776556 46456.19746673
+

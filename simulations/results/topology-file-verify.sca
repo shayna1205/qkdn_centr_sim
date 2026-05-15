@@ -1,0 +1,640 @@
+version 3
+run BusyAwareFixed-0-20260430-10:44:28-33760
+attr configname BusyAwareFixed
+attr datetime 20260430-10:44:28
+attr datetimef 20260430-104428
+attr experiment BusyAwareFixed
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 33760
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config output-scalar-file results/topology-file-verify.sca
+config output-vector-file results/topology-file-verify.vec
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"busyAware\""
+config network src.CentralizedQkdnNetwork
+config sim-time-limit 2400s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.fixedPairs "\"1-21 2-35 6-34 22-21 3-37 13-36\""
+config *.controller.fixedInterArrivalMin 20s
+config *.controller.fixedInterArrivalMax 60s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"10 30 60\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 1800s
+config output-scalar-file results/BusyAwareFixed-0.sca
+config output-vector-file results/BusyAwareFixed-0.vec
+config record-eventlog false
+
+par CentralizedQkdnNetwork.controller typename "\"src.QKDNC\""
+par CentralizedQkdnNetwork.controller edgeFile "\"D:/omnetppprojects/38edges.txt\""
+par CentralizedQkdnNetwork.controller nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+par CentralizedQkdnNetwork.controller requestMode "\"fixedPairs\""
+par CentralizedQkdnNetwork.controller pathSelection "\"busyAware\""
+par CentralizedQkdnNetwork.controller fixedPairs "\"1-21 2-35 6-34 22-21 3-37 13-36\""
+par CentralizedQkdnNetwork.controller fixedInterArrivalMin 20s
+attr unit s
+par CentralizedQkdnNetwork.controller fixedInterArrivalMax 60s
+attr unit s
+par CentralizedQkdnNetwork.controller fixedKeyBytes 10000
+par CentralizedQkdnNetwork.controller randomInterArrivalOptions "\"10 30 60\""
+par CentralizedQkdnNetwork.controller randomMinKeyBytes 1024
+par CentralizedQkdnNetwork.controller randomMaxKeyBytes 10240
+par CentralizedQkdnNetwork.controller trafficEndTime 1800s
+attr unit s
+par CentralizedQkdnNetwork.controller bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.controller generatedTasks 263
+scalar CentralizedQkdnNetwork.controller completedTasks 263
+scalar CentralizedQkdnNetwork.controller droppedTasks 0
+scalar CentralizedQkdnNetwork.controller avgTaskDelay 13.7231774154
+scalar CentralizedQkdnNetwork.controller maxTaskDelay 25.93055197969
+scalar CentralizedQkdnNetwork.controller avgCacheWait 2.5681144663469
+scalar CentralizedQkdnNetwork.controller maxCacheWait 15.93055197969
+scalar CentralizedQkdnNetwork.controller edge1.useCount 0
+scalar CentralizedQkdnNetwork.controller edge1.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge2.useCount 43
+scalar CentralizedQkdnNetwork.controller edge2.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge3.useCount 44
+scalar CentralizedQkdnNetwork.controller edge3.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge4.useCount 44
+scalar CentralizedQkdnNetwork.controller edge4.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge5.useCount 44
+scalar CentralizedQkdnNetwork.controller edge5.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge6.useCount 87
+scalar CentralizedQkdnNetwork.controller edge6.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge7.useCount 87
+scalar CentralizedQkdnNetwork.controller edge7.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge8.useCount 87
+scalar CentralizedQkdnNetwork.controller edge8.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge9.useCount 87
+scalar CentralizedQkdnNetwork.controller edge9.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge10.useCount 131
+scalar CentralizedQkdnNetwork.controller edge10.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge11.useCount 131
+scalar CentralizedQkdnNetwork.controller edge11.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge12.useCount 44
+scalar CentralizedQkdnNetwork.controller edge12.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge13.useCount 44
+scalar CentralizedQkdnNetwork.controller edge13.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge14.useCount 42
+scalar CentralizedQkdnNetwork.controller edge14.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge15.useCount 42
+scalar CentralizedQkdnNetwork.controller edge15.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge16.useCount 42
+scalar CentralizedQkdnNetwork.controller edge16.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge17.useCount 42
+scalar CentralizedQkdnNetwork.controller edge17.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge18.useCount 42
+scalar CentralizedQkdnNetwork.controller edge18.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge19.useCount 86
+scalar CentralizedQkdnNetwork.controller edge19.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge20.useCount 47
+scalar CentralizedQkdnNetwork.controller edge20.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge21.useCount 47
+scalar CentralizedQkdnNetwork.controller edge21.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge22.useCount 47
+scalar CentralizedQkdnNetwork.controller edge22.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge23.useCount 0
+scalar CentralizedQkdnNetwork.controller edge23.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge24.useCount 0
+scalar CentralizedQkdnNetwork.controller edge24.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge25.useCount 47
+scalar CentralizedQkdnNetwork.controller edge25.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge26.useCount 47
+scalar CentralizedQkdnNetwork.controller edge26.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge27.useCount 47
+scalar CentralizedQkdnNetwork.controller edge27.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge28.useCount 47
+scalar CentralizedQkdnNetwork.controller edge28.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge29.useCount 90
+scalar CentralizedQkdnNetwork.controller edge29.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge30.useCount 134
+scalar CentralizedQkdnNetwork.controller edge30.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge31.useCount 134
+scalar CentralizedQkdnNetwork.controller edge31.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge32.useCount 85
+scalar CentralizedQkdnNetwork.controller edge32.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge33.useCount 85
+scalar CentralizedQkdnNetwork.controller edge33.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge34.useCount 85
+scalar CentralizedQkdnNetwork.controller edge34.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge35.useCount 85
+scalar CentralizedQkdnNetwork.controller edge35.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge36.useCount 44
+scalar CentralizedQkdnNetwork.controller edge36.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge37.useCount 44
+scalar CentralizedQkdnNetwork.controller edge37.estimatedQueueDepthAtEnd 0
+scalar CentralizedQkdnNetwork.controller edge38.useCount 44
+scalar CentralizedQkdnNetwork.controller edge38.estimatedQueueDepthAtEnd 0
+par CentralizedQkdnNetwork.qkr[0] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[0] edgeIndex 0
+scalar CentralizedQkdnNetwork.qkr[0] acceptedTasks 0
+scalar CentralizedQkdnNetwork.qkr[0] completedTasks 0
+scalar CentralizedQkdnNetwork.qkr[0] maxQueueLength 0
+scalar CentralizedQkdnNetwork.qkr[0] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[1] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[1] edgeIndex 1
+scalar CentralizedQkdnNetwork.qkr[1] acceptedTasks 43
+scalar CentralizedQkdnNetwork.qkr[1] completedTasks 43
+scalar CentralizedQkdnNetwork.qkr[1] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[1] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[2] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[2] edgeIndex 2
+scalar CentralizedQkdnNetwork.qkr[2] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[2] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[2] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[2] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[3] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[3] edgeIndex 3
+scalar CentralizedQkdnNetwork.qkr[3] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[3] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[3] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[3] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[4] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[4] edgeIndex 4
+scalar CentralizedQkdnNetwork.qkr[4] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[4] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[4] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[4] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[5] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[5] edgeIndex 5
+scalar CentralizedQkdnNetwork.qkr[5] acceptedTasks 87
+scalar CentralizedQkdnNetwork.qkr[5] completedTasks 87
+scalar CentralizedQkdnNetwork.qkr[5] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[5] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[6] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[6] edgeIndex 6
+scalar CentralizedQkdnNetwork.qkr[6] acceptedTasks 87
+scalar CentralizedQkdnNetwork.qkr[6] completedTasks 87
+scalar CentralizedQkdnNetwork.qkr[6] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[6] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[7] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[7] edgeIndex 7
+scalar CentralizedQkdnNetwork.qkr[7] acceptedTasks 87
+scalar CentralizedQkdnNetwork.qkr[7] completedTasks 87
+scalar CentralizedQkdnNetwork.qkr[7] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[7] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[8] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[8] edgeIndex 8
+scalar CentralizedQkdnNetwork.qkr[8] acceptedTasks 87
+scalar CentralizedQkdnNetwork.qkr[8] completedTasks 87
+scalar CentralizedQkdnNetwork.qkr[8] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[8] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[9] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[9] edgeIndex 9
+scalar CentralizedQkdnNetwork.qkr[9] acceptedTasks 131
+scalar CentralizedQkdnNetwork.qkr[9] completedTasks 131
+scalar CentralizedQkdnNetwork.qkr[9] maxQueueLength 2
+scalar CentralizedQkdnNetwork.qkr[9] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[10] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[10] edgeIndex 10
+scalar CentralizedQkdnNetwork.qkr[10] acceptedTasks 131
+scalar CentralizedQkdnNetwork.qkr[10] completedTasks 131
+scalar CentralizedQkdnNetwork.qkr[10] maxQueueLength 2
+scalar CentralizedQkdnNetwork.qkr[10] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[11] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[11] edgeIndex 11
+scalar CentralizedQkdnNetwork.qkr[11] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[11] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[11] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[11] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[12] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[12] edgeIndex 12
+scalar CentralizedQkdnNetwork.qkr[12] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[12] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[12] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[12] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[13] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[13] edgeIndex 13
+scalar CentralizedQkdnNetwork.qkr[13] acceptedTasks 42
+scalar CentralizedQkdnNetwork.qkr[13] completedTasks 42
+scalar CentralizedQkdnNetwork.qkr[13] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[13] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[14] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[14] edgeIndex 14
+scalar CentralizedQkdnNetwork.qkr[14] acceptedTasks 42
+scalar CentralizedQkdnNetwork.qkr[14] completedTasks 42
+scalar CentralizedQkdnNetwork.qkr[14] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[14] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[15] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[15] edgeIndex 15
+scalar CentralizedQkdnNetwork.qkr[15] acceptedTasks 42
+scalar CentralizedQkdnNetwork.qkr[15] completedTasks 42
+scalar CentralizedQkdnNetwork.qkr[15] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[15] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[16] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[16] edgeIndex 16
+scalar CentralizedQkdnNetwork.qkr[16] acceptedTasks 42
+scalar CentralizedQkdnNetwork.qkr[16] completedTasks 42
+scalar CentralizedQkdnNetwork.qkr[16] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[16] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[17] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[17] edgeIndex 17
+scalar CentralizedQkdnNetwork.qkr[17] acceptedTasks 42
+scalar CentralizedQkdnNetwork.qkr[17] completedTasks 42
+scalar CentralizedQkdnNetwork.qkr[17] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[17] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[18] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[18] edgeIndex 18
+scalar CentralizedQkdnNetwork.qkr[18] acceptedTasks 86
+scalar CentralizedQkdnNetwork.qkr[18] completedTasks 86
+scalar CentralizedQkdnNetwork.qkr[18] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[18] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[19] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[19] edgeIndex 19
+scalar CentralizedQkdnNetwork.qkr[19] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[19] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[19] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[19] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[20] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[20] edgeIndex 20
+scalar CentralizedQkdnNetwork.qkr[20] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[20] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[20] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[20] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[21] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[21] edgeIndex 21
+scalar CentralizedQkdnNetwork.qkr[21] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[21] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[21] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[21] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[22] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[22] edgeIndex 22
+scalar CentralizedQkdnNetwork.qkr[22] acceptedTasks 0
+scalar CentralizedQkdnNetwork.qkr[22] completedTasks 0
+scalar CentralizedQkdnNetwork.qkr[22] maxQueueLength 0
+scalar CentralizedQkdnNetwork.qkr[22] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[23] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[23] edgeIndex 23
+scalar CentralizedQkdnNetwork.qkr[23] acceptedTasks 0
+scalar CentralizedQkdnNetwork.qkr[23] completedTasks 0
+scalar CentralizedQkdnNetwork.qkr[23] maxQueueLength 0
+scalar CentralizedQkdnNetwork.qkr[23] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[24] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[24] edgeIndex 24
+scalar CentralizedQkdnNetwork.qkr[24] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[24] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[24] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[24] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[25] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[25] edgeIndex 25
+scalar CentralizedQkdnNetwork.qkr[25] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[25] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[25] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[25] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[26] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[26] edgeIndex 26
+scalar CentralizedQkdnNetwork.qkr[26] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[26] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[26] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[26] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[27] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[27] edgeIndex 27
+scalar CentralizedQkdnNetwork.qkr[27] acceptedTasks 47
+scalar CentralizedQkdnNetwork.qkr[27] completedTasks 47
+scalar CentralizedQkdnNetwork.qkr[27] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[27] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[28] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[28] edgeIndex 28
+scalar CentralizedQkdnNetwork.qkr[28] acceptedTasks 90
+scalar CentralizedQkdnNetwork.qkr[28] completedTasks 90
+scalar CentralizedQkdnNetwork.qkr[28] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[28] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[29] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[29] edgeIndex 29
+scalar CentralizedQkdnNetwork.qkr[29] acceptedTasks 134
+scalar CentralizedQkdnNetwork.qkr[29] completedTasks 134
+scalar CentralizedQkdnNetwork.qkr[29] maxQueueLength 2
+scalar CentralizedQkdnNetwork.qkr[29] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[30] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[30] edgeIndex 30
+scalar CentralizedQkdnNetwork.qkr[30] acceptedTasks 134
+scalar CentralizedQkdnNetwork.qkr[30] completedTasks 134
+scalar CentralizedQkdnNetwork.qkr[30] maxQueueLength 2
+scalar CentralizedQkdnNetwork.qkr[30] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[31] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[31] edgeIndex 31
+scalar CentralizedQkdnNetwork.qkr[31] acceptedTasks 85
+scalar CentralizedQkdnNetwork.qkr[31] completedTasks 85
+scalar CentralizedQkdnNetwork.qkr[31] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[31] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[32] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[32] edgeIndex 32
+scalar CentralizedQkdnNetwork.qkr[32] acceptedTasks 85
+scalar CentralizedQkdnNetwork.qkr[32] completedTasks 85
+scalar CentralizedQkdnNetwork.qkr[32] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[32] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[33] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[33] edgeIndex 33
+scalar CentralizedQkdnNetwork.qkr[33] acceptedTasks 85
+scalar CentralizedQkdnNetwork.qkr[33] completedTasks 85
+scalar CentralizedQkdnNetwork.qkr[33] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[33] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[34] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[34] edgeIndex 34
+scalar CentralizedQkdnNetwork.qkr[34] acceptedTasks 85
+scalar CentralizedQkdnNetwork.qkr[34] completedTasks 85
+scalar CentralizedQkdnNetwork.qkr[34] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[34] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[35] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[35] edgeIndex 35
+scalar CentralizedQkdnNetwork.qkr[35] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[35] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[35] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[35] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[36] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[36] edgeIndex 36
+scalar CentralizedQkdnNetwork.qkr[36] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[36] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[36] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[36] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkr[37] typename "\"src.QKRLink\""
+par CentralizedQkdnNetwork.qkr[37] edgeIndex 37
+scalar CentralizedQkdnNetwork.qkr[37] acceptedTasks 44
+scalar CentralizedQkdnNetwork.qkr[37] completedTasks 44
+scalar CentralizedQkdnNetwork.qkr[37] maxQueueLength 1
+scalar CentralizedQkdnNetwork.qkr[37] queueLengthAtEnd 0
+par CentralizedQkdnNetwork.qkd[0] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[0] edgeIndex 0
+par CentralizedQkdnNetwork.qkd[0] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[0] producedTasks 0
+scalar CentralizedQkdnNetwork.qkd[0] peakCacheBytes 0
+scalar CentralizedQkdnNetwork.qkd[0] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[1] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[1] edgeIndex 1
+par CentralizedQkdnNetwork.qkd[1] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[1] producedTasks 43
+scalar CentralizedQkdnNetwork.qkd[1] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[1] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[2] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[2] edgeIndex 2
+par CentralizedQkdnNetwork.qkd[2] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[2] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[2] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[2] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[3] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[3] edgeIndex 3
+par CentralizedQkdnNetwork.qkd[3] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[3] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[3] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[3] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[4] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[4] edgeIndex 4
+par CentralizedQkdnNetwork.qkd[4] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[4] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[4] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[4] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[5] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[5] edgeIndex 5
+par CentralizedQkdnNetwork.qkd[5] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[5] producedTasks 87
+scalar CentralizedQkdnNetwork.qkd[5] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[5] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[6] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[6] edgeIndex 6
+par CentralizedQkdnNetwork.qkd[6] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[6] producedTasks 87
+scalar CentralizedQkdnNetwork.qkd[6] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[6] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[7] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[7] edgeIndex 7
+par CentralizedQkdnNetwork.qkd[7] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[7] producedTasks 87
+scalar CentralizedQkdnNetwork.qkd[7] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[7] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[8] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[8] edgeIndex 8
+par CentralizedQkdnNetwork.qkd[8] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[8] producedTasks 87
+scalar CentralizedQkdnNetwork.qkd[8] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[8] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[9] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[9] edgeIndex 9
+par CentralizedQkdnNetwork.qkd[9] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[9] producedTasks 131
+scalar CentralizedQkdnNetwork.qkd[9] peakCacheBytes 20000
+scalar CentralizedQkdnNetwork.qkd[9] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[10] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[10] edgeIndex 10
+par CentralizedQkdnNetwork.qkd[10] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[10] producedTasks 131
+scalar CentralizedQkdnNetwork.qkd[10] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[10] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[11] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[11] edgeIndex 11
+par CentralizedQkdnNetwork.qkd[11] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[11] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[11] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[11] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[12] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[12] edgeIndex 12
+par CentralizedQkdnNetwork.qkd[12] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[12] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[12] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[12] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[13] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[13] edgeIndex 13
+par CentralizedQkdnNetwork.qkd[13] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[13] producedTasks 42
+scalar CentralizedQkdnNetwork.qkd[13] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[13] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[14] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[14] edgeIndex 14
+par CentralizedQkdnNetwork.qkd[14] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[14] producedTasks 42
+scalar CentralizedQkdnNetwork.qkd[14] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[14] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[15] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[15] edgeIndex 15
+par CentralizedQkdnNetwork.qkd[15] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[15] producedTasks 42
+scalar CentralizedQkdnNetwork.qkd[15] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[15] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[16] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[16] edgeIndex 16
+par CentralizedQkdnNetwork.qkd[16] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[16] producedTasks 42
+scalar CentralizedQkdnNetwork.qkd[16] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[16] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[17] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[17] edgeIndex 17
+par CentralizedQkdnNetwork.qkd[17] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[17] producedTasks 42
+scalar CentralizedQkdnNetwork.qkd[17] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[17] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[18] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[18] edgeIndex 18
+par CentralizedQkdnNetwork.qkd[18] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[18] producedTasks 86
+scalar CentralizedQkdnNetwork.qkd[18] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[18] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[19] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[19] edgeIndex 19
+par CentralizedQkdnNetwork.qkd[19] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[19] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[19] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[19] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[20] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[20] edgeIndex 20
+par CentralizedQkdnNetwork.qkd[20] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[20] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[20] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[20] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[21] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[21] edgeIndex 21
+par CentralizedQkdnNetwork.qkd[21] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[21] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[21] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[21] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[22] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[22] edgeIndex 22
+par CentralizedQkdnNetwork.qkd[22] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[22] producedTasks 0
+scalar CentralizedQkdnNetwork.qkd[22] peakCacheBytes 0
+scalar CentralizedQkdnNetwork.qkd[22] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[23] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[23] edgeIndex 23
+par CentralizedQkdnNetwork.qkd[23] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[23] producedTasks 0
+scalar CentralizedQkdnNetwork.qkd[23] peakCacheBytes 0
+scalar CentralizedQkdnNetwork.qkd[23] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[24] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[24] edgeIndex 24
+par CentralizedQkdnNetwork.qkd[24] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[24] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[24] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[24] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[25] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[25] edgeIndex 25
+par CentralizedQkdnNetwork.qkd[25] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[25] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[25] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[25] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[26] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[26] edgeIndex 26
+par CentralizedQkdnNetwork.qkd[26] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[26] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[26] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[26] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[27] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[27] edgeIndex 27
+par CentralizedQkdnNetwork.qkd[27] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[27] producedTasks 47
+scalar CentralizedQkdnNetwork.qkd[27] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[27] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[28] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[28] edgeIndex 28
+par CentralizedQkdnNetwork.qkd[28] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[28] producedTasks 90
+scalar CentralizedQkdnNetwork.qkd[28] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[28] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[29] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[29] edgeIndex 29
+par CentralizedQkdnNetwork.qkd[29] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[29] producedTasks 134
+scalar CentralizedQkdnNetwork.qkd[29] peakCacheBytes 20000
+scalar CentralizedQkdnNetwork.qkd[29] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[30] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[30] edgeIndex 30
+par CentralizedQkdnNetwork.qkd[30] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[30] producedTasks 134
+scalar CentralizedQkdnNetwork.qkd[30] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[30] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[31] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[31] edgeIndex 31
+par CentralizedQkdnNetwork.qkd[31] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[31] producedTasks 85
+scalar CentralizedQkdnNetwork.qkd[31] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[31] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[32] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[32] edgeIndex 32
+par CentralizedQkdnNetwork.qkd[32] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[32] producedTasks 85
+scalar CentralizedQkdnNetwork.qkd[32] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[32] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[33] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[33] edgeIndex 33
+par CentralizedQkdnNetwork.qkd[33] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[33] producedTasks 85
+scalar CentralizedQkdnNetwork.qkd[33] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[33] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[34] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[34] edgeIndex 34
+par CentralizedQkdnNetwork.qkd[34] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[34] producedTasks 85
+scalar CentralizedQkdnNetwork.qkd[34] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[34] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[35] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[35] edgeIndex 35
+par CentralizedQkdnNetwork.qkd[35] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[35] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[35] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[35] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[36] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[36] edgeIndex 36
+par CentralizedQkdnNetwork.qkd[36] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[36] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[36] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[36] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork.qkd[37] typename "\"src.QKDLink\""
+par CentralizedQkdnNetwork.qkd[37] edgeIndex 37
+par CentralizedQkdnNetwork.qkd[37] bitRateBps 8000bps
+attr unit bps
+scalar CentralizedQkdnNetwork.qkd[37] producedTasks 44
+scalar CentralizedQkdnNetwork.qkd[37] peakCacheBytes 10000
+scalar CentralizedQkdnNetwork.qkd[37] cacheBytesAtEnd 0
+par CentralizedQkdnNetwork typename "\"src.CentralizedQkdnNetwork\""
+par CentralizedQkdnNetwork numEdges 38
+par CentralizedQkdnNetwork bitRateBps 8000bps
+attr unit bps
+

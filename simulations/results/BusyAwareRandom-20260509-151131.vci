@@ -1,0 +1,54 @@
+file 102135 1778318272                                          
+version 3
+run BusyAwareRandom-0-20260509-15:11:31-16080
+attr configname BusyAwareRandom
+attr datetime 20260509-15:11:31
+attr datetimef 20260509-151131
+attr experiment BusyAwareRandom
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network src.CentralizedQkdnNetwork
+attr processid 16080
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 1
+config *.controller.requestMode "\"randomPairs\""
+config *.controller.pathSelection "\"busyAware\""
+config network src.CentralizedQkdnNetwork
+config seed-set 1
+config sim-time-limit 4500s
+config description "Centralized QKDN on-demand key generation simulation"
+config *.controller.edgeFile "\"D:/omnetppprojects/38edges.txt\""
+config *.controller.nodeFile "\"D:/omnetppprojects/37nodes.xlsx\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"fixedPairs\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.fixedPairs "\"1-21 1-14 1-10 1-25 1-35 1-22\""
+config *.controller.fixedFirstArrival 1s
+config *.controller.fixedInitialPairSpacing 1s
+config *.controller.fixedInterArrivalMin 30s
+config *.controller.fixedInterArrivalMax 180s
+config *.controller.fixedKeyBytes 10000
+config *.controller.randomInterArrivalOptions "\"3 6 10\""
+config *.controller.randomMinKeyBytes 1024
+config *.controller.randomMaxKeyBytes 10240
+config *.controller.trafficEndTime 3600s
+config output-scalar-file results/BusyAwareRandom-20260509-151131.sca
+config output-vector-file results/BusyAwareRandom-20260509-151131.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1938 13031 22 11085 7.929 3599.503 577 1.024 21.675 3775.027 31180.953899
+1	14969 13028 22 11085 7.929 3599.503 577 1.024 21.675 3749.379 30822.686245
+2	27997 10779 22 11085 7.929 3599.503 577 1 13 3268 23030
+3	38776 63357 22 11085 7.929 3599.503 3268 0 12.33 2215.577 11414.028963
+
