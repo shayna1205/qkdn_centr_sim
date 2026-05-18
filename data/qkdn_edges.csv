@@ -1,4 +1,4 @@
-edgeId,srcId,srcName,dstId,dstName
+﻿edgeId,srcId,srcName,dstId,dstName
 1,1,北京1,2,北京2
 2,1,北京1,6,天津
 3,2,北京2,5,沈阳

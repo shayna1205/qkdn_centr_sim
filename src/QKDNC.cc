@@ -8,7 +8,6 @@
 #include <filesystem>
 #include <fstream>
 #include <functional>
-#include <iomanip>
 #include <limits>
 #include <queue>
 #include <sstream>
@@ -592,10 +591,7 @@ void QKDNC::parseRandomIntervals()
 void QKDNC::scheduleInitialRequests()
 {
     if (requestMode == "randomPairs") {
-        if (!loadWorkingTrace()) {
-            generateWorkingTrace();
-            saveWorkingTrace();
-        }
+        loadWorkingTrace();
         scheduleNextWorkingTraceEntry();
         return;
     }
@@ -642,11 +638,11 @@ std::string QKDNC::workingTracePath() const
     return path.empty() ? "results/workingTrace.csv" : path;
 }
 
-bool QKDNC::loadWorkingTrace()
+void QKDNC::loadWorkingTrace()
 {
     std::string path = workingTracePath();
     if (!std::filesystem::exists(path))
-        return false;
+        throw cRuntimeError("workingTrace file '%s' does not exist. Generate it with scripts/generate_working_trace.py before running randomPairs mode.", path.c_str());
 
     std::ifstream in(path);
     if (!in.is_open())
@@ -704,78 +700,6 @@ bool QKDNC::loadWorkingTrace()
     EV_INFO << "[QKDNC] loaded workingTrace file=" << path
             << ", entries=" << workingTrace.size()
             << "\n";
-    return true;
-}
-
-void QKDNC::generateWorkingTrace()
-{
-    if (fixedPairs.empty())
-        throw cRuntimeError("Cannot generate workingTrace: fixedPairs is empty");
-
-    int traceCount = par("workingTraceTaskCount").intValue();
-    int keyBytes = par("fixedKeyBytes").intValue();
-    double minInterval = par("fixedInterArrivalMin").doubleValue();
-    double maxInterval = par("fixedInterArrivalMax").doubleValue();
-    if (traceCount <= 0)
-        throw cRuntimeError("workingTraceTaskCount must be positive");
-    if (minInterval <= 0 || maxInterval < minInterval)
-        throw cRuntimeError("Invalid fixed inter-arrival range: min=%g max=%g", minInterval, maxInterval);
-
-    workingTrace.clear();
-    workingTrace.reserve(traceCount);
-    nextWorkingTraceIndex = 0;
-
-    std::vector<simtime_t> nextArrival(fixedPairs.size());
-    simtime_t firstArrival = par("fixedFirstArrival").doubleValue();
-    for (int i = 0; i < (int)fixedPairs.size(); ++i) {
-        nextArrival[i] = firstArrival;
-        if (i > 0)
-            nextArrival[i] += uniform(0, minInterval);
-    }
-
-    for (int traceIndex = 0; traceIndex < traceCount; ++traceIndex) {
-        int pairIndex = 0;
-        for (int i = 1; i < (int)nextArrival.size(); ++i) {
-            if (nextArrival[i] < nextArrival[pairIndex])
-                pairIndex = i;
-        }
-
-        const auto& pair = fixedPairs[pairIndex];
-        workingTrace.push_back({traceIndex, pairIndex, pair.first, pair.second, keyBytes, nextArrival[pairIndex]});
-        nextArrival[pairIndex] += uniform(minInterval, maxInterval);
-    }
-
-    EV_INFO << "[QKDNC] generated workingTrace entries=" << workingTrace.size()
-            << ", pairs=" << fixedPairs.size()
-            << ", perPairInterval=[" << minInterval << "," << maxInterval << "]"
-            << ", keyBytes=" << keyBytes
-            << "\n";
-}
-
-void QKDNC::saveWorkingTrace() const
-{
-    std::string path = workingTracePath();
-
-    std::filesystem::path filePath(path);
-    if (filePath.has_parent_path())
-        std::filesystem::create_directories(filePath.parent_path());
-
-    std::ofstream out(path);
-    if (!out.is_open())
-        throw cRuntimeError("Cannot write workingTrace file '%s'", path.c_str());
-
-    out << "traceIndex,arrivalTime,srcId,dstId,keyBytes,userId\n";
-    out << std::setprecision(12);
-    for (const auto& entry : workingTrace) {
-        out << entry.traceIndex << ","
-            << entry.arrivalTime.dbl() << ","
-            << entry.srcId << ","
-            << entry.dstId << ","
-            << entry.keyBytes << ","
-            << entry.userId << "\n";
-    }
-
-    EV_INFO << "[QKDNC] saved workingTrace file=" << path << "\n";
 }
 
 void QKDNC::scheduleNextWorkingTraceEntry()

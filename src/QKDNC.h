@@ -138,9 +138,7 @@ class QKDNC : public omnetpp::cSimpleModule
     void scheduleNextFixedRequest(int pairIndex);
     void scheduleNextRandomRequest();
     std::string workingTracePath() const;
-    bool loadWorkingTrace();
-    void generateWorkingTrace();
-    void saveWorkingTrace() const;
+    void loadWorkingTrace();
     void scheduleNextWorkingTraceEntry();
     void finishWorkingTraceRunIfDone();
     void processRequest(int userId, int srcId, int dstId, int keyBytes);
