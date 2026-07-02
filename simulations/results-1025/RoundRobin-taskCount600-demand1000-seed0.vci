@@ -1,0 +1,51 @@
+file 45205 1780567807                                           
+version 3
+run RoundRobin-0-20260604-18:10:05-47512
+attr configname RoundRobin
+attr datetime 20260604-18:10:05
+attr datetimef 20260604-181005
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=600, $demand=1000"
+attr iterationvarsd taskCount=600/demand=1000
+attr iterationvarsf taskCount=600,demand=1000-
+attr measurement "$taskCount=600, $demand=1000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+itervar demand 1000
+itervar taskCount 600
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 0
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count600-demand1000-seed0.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount600-demand1000-seed0.sca
+config output-vector-file results-1025/RoundRobin-taskCount600-demand1000-seed0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1903 8674 7 4185 2 3798 600 1 1 600 600
+1	10577 8674 7 4185 2 3798 600 1 1 600 600
+2	19251 8674 7 4185 2 3798 600 1 2 1195 2385
+3	27925 17278 7 4185 2 3798 1195 0 0 0 0
+

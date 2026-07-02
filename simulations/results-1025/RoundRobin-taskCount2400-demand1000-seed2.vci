@@ -1,0 +1,51 @@
+file 188862 1780567881                                          
+version 3
+run RoundRobin-14-20260604-18:11:12-47512
+attr configname RoundRobin
+attr datetime 20260604-18:11:12
+attr datetimef 20260604-181112
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=2400, $demand=1000"
+attr iterationvarsd taskCount=2400/demand=1000
+attr iterationvarsf taskCount=2400,demand=1000-
+attr measurement "$taskCount=2400, $demand=1000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 2
+attr replication #2
+attr resultdir results
+attr runnumber 14
+attr seedset 2
+itervar demand 1000
+itervar taskCount 2400
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 2
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count2400-demand1000-seed2.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount2400-demand1000-seed2.sca
+config output-vector-file results-1025/RoundRobin-taskCount2400-demand1000-seed2.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1913 37453 7 16740 2 15094 2400 1 1 2400 2400
+1	39366 37453 7 16740 2 15094 2400 1 1 2400 2400
+2	76819 37453 7 16740 2 15094 2400 1 2 4780 9540
+3	114272 74588 7 16740 2 15094 4780 0 0 0 0
+

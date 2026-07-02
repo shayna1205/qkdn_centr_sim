@@ -1,0 +1,51 @@
+file 53269 1780568006                                           
+version 3
+run RoundRobinSecond-3-20260604-18:13:24-1044
+attr configname RoundRobinSecond
+attr datetime 20260604-18:13:24
+attr datetimef 20260604-181324
+attr experiment RoundRobinSecond
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=600, $demand=10000"
+attr iterationvarsd taskCount=600/demand=10000
+attr iterationvarsf taskCount=600,demand=10000-
+attr measurement "$taskCount=600, $demand=10000"
+attr network src.CentralizedQkdnNetwork
+attr processid 1044
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 3
+attr seedset 0
+itervar demand 10000
+itervar taskCount 600
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestAndSecond\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 0
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count600-demand10000-seed0.csv\""
+config output-scalar-file results-1025/RoundRobinSecond-taskCount600-demand10000-seed0.sca
+config output-vector-file results-1025/RoundRobinSecond-taskCount600-demand10000-seed0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1944 9318 14 5605 11 3807 600 10 24 6088 62254
+1	11262 9318 14 5605 11 3807 600 10 24 6088 62254
+2	20580 8718 14 5605 11 3807 600 1 3 1649 4647
+3	29298 23969 14 5605 11 3807 1649 0 14 171 971
+

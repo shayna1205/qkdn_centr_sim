@@ -1,0 +1,51 @@
+file 52063 1780568001                                           
+version 3
+run RoundRobinSecond-1-20260604-18:13:18-1044
+attr configname RoundRobinSecond
+attr datetime 20260604-18:13:18
+attr datetimef 20260604-181318
+attr experiment RoundRobinSecond
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=600, $demand=1000"
+attr iterationvarsd taskCount=600/demand=1000
+attr iterationvarsf taskCount=600,demand=1000-
+attr measurement "$taskCount=600, $demand=1000"
+attr network src.CentralizedQkdnNetwork
+attr processid 1044
+attr repetition 1
+attr replication #1
+attr resultdir results
+attr runnumber 1
+attr seedset 1
+itervar demand 1000
+itervar taskCount 600
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestAndSecond\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 1
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count600-demand1000-seed1.csv\""
+config output-scalar-file results-1025/RoundRobinSecond-taskCount600-demand1000-seed1.sca
+config output-vector-file results-1025/RoundRobinSecond-taskCount600-demand1000-seed1.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1936 8704 7 5565 2 3884 600 1 1 600 600
+1	10640 8704 7 5565 2 3884 600 1 1 600 600
+2	19344 8704 7 5565 2 3884 600 1 3 1655 4677
+3	28048 24013 7 5565 2 3884 1655 0 0 0 0
+

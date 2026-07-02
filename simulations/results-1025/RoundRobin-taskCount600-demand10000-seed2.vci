@@ -1,0 +1,51 @@
+file 46478 1780567826                                           
+version 3
+run RoundRobin-5-20260604-18:10:23-47512
+attr configname RoundRobin
+attr datetime 20260604-18:10:23
+attr datetimef 20260604-181023
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=600, $demand=10000"
+attr iterationvarsd taskCount=600/demand=10000
+attr iterationvarsf taskCount=600,demand=10000-
+attr measurement "$taskCount=600, $demand=10000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 2
+attr replication #2
+attr resultdir results
+attr runnumber 5
+attr seedset 2
+itervar demand 10000
+itervar taskCount 600
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 2
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count600-demand10000-seed2.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount600-demand10000-seed2.sca
+config output-vector-file results-1025/RoundRobin-taskCount600-demand10000-seed2.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1911 9279 10 4194 11 3854 600 10 10 6000 60000
+1	11190 9279 10 4194 11 3854 600 10 10 6000 60000
+2	20469 8679 10 4194 11 3854 600 1 2 1198 2394
+3	29148 17328 10 4194 11 3854 1198 0 0 0 0
+

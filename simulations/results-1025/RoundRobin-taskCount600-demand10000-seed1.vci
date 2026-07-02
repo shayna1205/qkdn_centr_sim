@@ -1,0 +1,51 @@
+file 46435 1780567823                                           
+version 3
+run RoundRobin-4-20260604-18:10:18-47512
+attr configname RoundRobin
+attr datetime 20260604-18:10:18
+attr datetimef 20260604-181018
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=600, $demand=10000"
+attr iterationvarsd taskCount=600/demand=10000
+attr iterationvarsf taskCount=600,demand=10000-
+attr measurement "$taskCount=600, $demand=10000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 1
+attr replication #1
+attr resultdir results
+attr runnumber 4
+attr seedset 1
+itervar demand 10000
+itervar taskCount 600
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 1
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count600-demand10000-seed1.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount600-demand10000-seed1.sca
+config output-vector-file results-1025/RoundRobin-taskCount600-demand10000-seed1.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1911 9270 10 4196 11 3893 600 10 14 6004 60096
+1	11181 9270 10 4196 11 3893 600 10 14 6004 60096
+2	20451 8670 10 4196 11 3893 600 1 2 1198 2394
+3	29121 17312 10 4196 11 3893 1198 0 4 4 16
+

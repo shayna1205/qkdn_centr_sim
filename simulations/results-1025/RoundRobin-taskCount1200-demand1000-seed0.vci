@@ -1,0 +1,51 @@
+file 90153 1780567832                                           
+version 3
+run RoundRobin-6-20260604-18:10:26-47512
+attr configname RoundRobin
+attr datetime 20260604-18:10:26
+attr datetimef 20260604-181026
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=1200, $demand=1000"
+attr iterationvarsd taskCount=1200/demand=1000
+attr iterationvarsf taskCount=1200,demand=1000-
+attr measurement "$taskCount=1200, $demand=1000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 6
+attr seedset 0
+itervar demand 1000
+itervar taskCount 1200
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 0
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count1200-demand1000-seed0.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount1200-demand1000-seed0.sca
+config output-vector-file results-1025/RoundRobin-taskCount1200-demand1000-seed0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1911 17674 7 8373 2 7609 1200 1 1 1200 1200
+1	19585 17674 7 8373 2 7609 1200 1 1 1200 1200
+2	37259 17674 7 8373 2 7609 1200 1 2 2391 4773
+3	54933 35218 7 8373 2 7609 2391 0 0 0 0
+

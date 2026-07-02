@@ -1,0 +1,51 @@
+file 193828 1780567889                                          
+version 3
+run RoundRobin-15-20260604-18:11:21-47512
+attr configname RoundRobin
+attr datetime 20260604-18:11:21
+attr datetimef 20260604-181121
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=2400, $demand=10000"
+attr iterationvarsd taskCount=2400/demand=10000
+attr iterationvarsf taskCount=2400,demand=10000-
+attr measurement "$taskCount=2400, $demand=10000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 15
+attr seedset 0
+itervar demand 10000
+itervar taskCount 2400
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 0
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count2400-demand10000-seed0.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount2400-demand10000-seed0.sca
+config output-vector-file results-1025/RoundRobin-taskCount2400-demand10000-seed0.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1921 39870 13 16758 11 15105 2400 10 11 24003 240063
+1	41791 39870 13 16758 11 15105 2400 10 11 24003 240063
+2	81661 37470 13 16758 11 15105 2400 1 2 4784 9552
+3	119131 74695 13 16758 11 15105 4784 0 1 3 3
+

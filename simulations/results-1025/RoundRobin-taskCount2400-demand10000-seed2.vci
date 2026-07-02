@@ -1,0 +1,51 @@
+file 193705 1780567906                                          
+version 3
+run RoundRobin-17-20260604-18:11:37-47512
+attr configname RoundRobin
+attr datetime 20260604-18:11:37
+attr datetimef 20260604-181137
+attr experiment RoundRobin
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=2400, $demand=10000"
+attr iterationvarsd taskCount=2400/demand=10000
+attr iterationvarsf taskCount=2400,demand=10000-
+attr measurement "$taskCount=2400, $demand=10000"
+attr network src.CentralizedQkdnNetwork
+attr processid 47512
+attr repetition 2
+attr replication #2
+attr resultdir results
+attr runnumber 17
+attr seedset 2
+itervar demand 10000
+itervar taskCount 2400
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 2
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count2400-demand10000-seed2.csv\""
+config output-scalar-file results-1025/RoundRobin-taskCount2400-demand10000-seed2.sca
+config output-vector-file results-1025/RoundRobin-taskCount2400-demand10000-seed2.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1921 39860 10 16744 11 15103 2400 10 14 24005 240117
+1	41781 39860 10 16744 11 15103 2400 10 14 24005 240117
+2	81641 37460 10 16744 11 15103 2400 1 2 4780 9540
+3	119101 74602 10 16744 11 15103 4780 0 4 5 17
+

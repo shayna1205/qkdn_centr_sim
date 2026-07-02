@@ -1,0 +1,51 @@
+file 224646 1780568104                                          
+version 3
+run RoundRobinSecond-16-20260604-18:14:52-1044
+attr configname RoundRobinSecond
+attr datetime 20260604-18:14:52
+attr datetimef 20260604-181452
+attr experiment RoundRobinSecond
+attr inifile omnetpp.ini
+attr iterationvars "$taskCount=2400, $demand=10000"
+attr iterationvarsd taskCount=2400/demand=10000
+attr iterationvarsf taskCount=2400,demand=10000-
+attr measurement "$taskCount=2400, $demand=10000"
+attr network src.CentralizedQkdnNetwork
+attr processid 1044
+attr repetition 1
+attr replication #1
+attr resultdir results
+attr runnumber 16
+attr seedset 1
+itervar demand 10000
+itervar taskCount 2400
+config repeat 3
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestAndSecond\""
+config network src.CentralizedQkdnNetwork
+config repeat 3
+config seed-set 1
+config description "Centralized QKDN on-demand key generation simulation"
+config *.numNodes 1025
+config *.controller.edgeFile "\"../data/qkdn_edges_1025nodes_3047links.csv\""
+config *.controller.nodeFile "\"../data/qkdn_nodes_1025.csv\""
+config *.bitRateBps 8000bps
+config *.controller.requestMode "\"workingTrace\""
+config *.controller.pathSelection "\"roundRobin\""
+config *.controller.candidatePathMode "\"shortestOnly\""
+config *.controller.workingTraceFile "\"../data/workingtrace-1025/workingTrace-ranInterval3-6-10-count2400-demand10000-seed1.csv\""
+config output-scalar-file results-1025/RoundRobinSecond-taskCount2400-demand10000-seed1.sca
+config output-vector-file results-1025/RoundRobinSecond-taskCount2400-demand10000-seed1.vec
+config record-eventlog false
+config cmdenv-express-mode false
+
+vector 0 CentralizedQkdnNetwork.controller taskDelay ETV
+vector 1 CentralizedQkdnNetwork.controller taskWorkingDuration ETV
+vector 2 CentralizedQkdnNetwork.controller taskHopCount ETV
+vector 3 CentralizedQkdnNetwork.controller cacheWait ETV
+0	1954 40281 10 22399 11 15277 2400 10 24 24262 246462
+1	42235 40281 10 22399 11 15277 2400 10 24 24262 246462
+2	82516 37881 10 22399 11 15277 2400 1 3 6605 18637
+3	120397 104247 10 22399 11 15277 6605 0 14 523 2443
+
